@@ -1,4 +1,3 @@
-### Hi there 👋
 <div align="center">
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Hi%20there!%20👋&fontSize=50&fontColor=ffffff&animation=fadeIn)
@@ -15,7 +14,7 @@
 
 ## 🛠️ Tech & Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,linux,docker,git,github,bash,K8s" />
+   <img src="https://skillicons.dev/icons?i=python,linux,docker,kubernetes,git,github,bash" />
 </p>
 
 ## 📊 GitHub Stats
@@ -28,6 +27,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/katerina-giann/)
 <!--[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kateri) -->
 <!--
+### Hi there 👋
 **katerinagiann/katerinagiann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
