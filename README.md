@@ -2,7 +2,7 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Hi%20there!%20👋&fontSize=50&fontColor=ffffff&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Welcome+to+my+profile!;Researcher+%7C+5G+%26+6G+%7C+Telecom;Exploring+DataOps+%26+building+cool+things)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Welcome+to+my+profile!;Researcher+%7C+5G+%26+6G+%7C+Telecom;Exploring+DevOps+%26+building+cool+things)](https://git.io/typing-svg)
 
 </div>
 
