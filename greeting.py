@@ -3,7 +3,7 @@ from datetime import datetime
 from urllib.parse import quote_plus
 from zoneinfo import ZoneInfo
 
-TZ = "EST"  # my time zone
+TZ = "Europe/Athens"  # my time zone
 hour = datetime.now(ZoneInfo(TZ)).hour
 
 if 5 <= hour < 12:
